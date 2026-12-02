@@ -309,22 +309,22 @@
             sensor-bindings = <&scroll_down_up>, <&volume_up_down>;
 
             bindings = <
-&trans  &trans  &trans         &trans            &trans  &trans  &trans  &trans        &kp UP_ARROW  &trans         &trans  &trans
-&trans  &trans  &trans         &kp D             &trans  &trans  &kp F4  &kp LEFT      &kp DOWN      &kp RIGHT      &trans  &trans
-&trans  &trans  &kp C_AC_BACK  &kp C_AC_FORWARD  &trans  &trans  &trans  &kp LG(LEFT)  &kp LEFT_GUI  &kp LG(RIGHT)  &kp P   &trans
-&trans  &trans  &trans         &trans            &trans  &trans  &trans  &trans        &trans        &trans         &trans  &trans
-                &trans         &trans            &trans  &trans  &trans  &trans        &trans        &trans
+&trans  &trans  &trans         &trans            &trans  &trans          &trans  &trans        &kp UP_ARROW  &trans         &trans  &trans
+&trans  &trans  &trans         &kp D             &trans  &msc SCRL_UP    &kp F4  &kp LEFT      &kp DOWN      &kp RIGHT      &trans  &trans
+&trans  &trans  &kp C_AC_BACK  &kp C_AC_FORWARD  &trans  &msc SCRL_DOWN  &trans  &kp LG(LEFT)  &kp LEFT_GUI  &kp LG(RIGHT)  &kp P   &trans
+&trans  &trans  &trans         &trans            &trans  &trans          &trans  &trans        &trans        &trans         &trans  &trans
+                &trans         &trans            &trans  &trans          &trans  &trans        &trans        &trans
             >;
         };
 
         MOUSE_R_LAYER {
             display-name = "mouse_r_layer";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans     &trans     &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp LCLK  &mkp MCLK  &mkp RCLK  &mo SCROLL_R_LAYER
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp MB4   &mkp MB5   &trans     &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans     &trans     &trans
-                &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans
+&trans  &trans  &trans  &trans     &trans     &trans     &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans     &trans     &trans     &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &mkp MCLK  &mkp RCLK  &mkp LCLK  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans     &trans     &trans     &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans     &trans     &trans     &trans  &trans  &trans  &trans
             >;
         };
 
