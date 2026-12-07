@@ -299,7 +299,7 @@
 &trans  &kp C_MUTE      &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp DELETE  &trans
 &trans  &msc SCRL_UP    &trans             &kp CARET        &kp HASH              &kp DOLLAR            &kp AT_SIGN       &kp EXCLAMATION    &kp COLON             &kp SEMICOLON          &kp ENTER   &trans
 &trans  &msc SCRL_DOWN  &bt BT_SEL 0       &bt BT_SEL 1     &bt BT_SEL 2          &bt BT_SEL 3          &kp PERCENT       &kp AMPERSAND      &kp SINGLE_QUOTE      &kp DOUBLE_QUOTES      &trans      &trans
-&trans  &trans          &trans             &trans           &trans                &trans                &trans            &trans             &kp SPACE             &trans                 &trans      &trans
+&trans  &trans          &trans             &trans           &trans                &kp C_AC_BACK         &kp C_AC_FORWARD  &trans             &kp SPACE             &trans                 &trans      &trans
                         &bt BT_CLR         &bt BT_CLR       &bt BT_CLR            &bt BT_CLR            &trans            &trans             &trans                &trans
             >;
         };
