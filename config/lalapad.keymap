@@ -246,6 +246,16 @@
             bindings = <&mkp MB3>;
             key-positions = <42 30>;
         };
+
+        migi {
+            bindings = <&mkp RCLK>;
+            key-positions = <37 38>;
+        };
+
+        tyuu {
+            bindings = <&mkp MCLK>;
+            key-positions = <38 45>;
+        };
     };
 
     macros {
@@ -272,10 +282,10 @@
             sensor-bindings = <&scroll_up_down>, <&scroll_up_down>;
 
             bindings = <
-&none  &kp Q      &kp W       &kp E        &kp R           &kp T      &kp Y          &kp U             &kp I            &kp O             &kp BACKSPACE          &trans
-&none  &kp A      &kp S       &kp D        &kp F           &kp G      &kp H          &kp J             &kp K            &kp L             &kp ENTER              &trans
-&none  &kp COMMA  &kp Z       &kp X        &kp C           &kp V      &kp B          &kp N             &kp M            &kp P             &mt LEFT_SHIFT PERIOD  &none
-&none  &kp LCTRL  &kp LCTRL   &lt 1 SPACE  &mo 2           &mkp LCLK  &mkp RCLK      &mt LEFT_ALT TAB  &lt 3 SPACE      &mt LEFT_ALT TAB  &kp LEFT_SHIFT         &none
+&none  &kp Q      &kp W       &kp E        &kp R           &kp T      &kp Y          &kp U             &kp I            &kp O       &kp BACKSPACE          &trans
+&none  &kp A      &kp S       &kp D        &kp F           &kp G      &kp H          &kp J             &kp K            &kp L       &kp ENTER              &trans
+&none  &kp COMMA  &kp Z       &kp X        &kp C           &kp V      &kp B          &kp N             &kp M            &kp P       &mt LEFT_SHIFT PERIOD  &none
+&none  &kp LCTRL  &mkp LCLK   &lt 1 SPACE  &mo 2           &mkp LCLK  &mkp RCLK      &mt LEFT_ALT TAB  &lt 3 SPACE      &mkp RCLK   &kp LEFT_SHIFT         &none
                   &kp ESCAPE  &trans       &kp LEFT_SHIFT  &kp RCTRL  &allow_pageup  &allow_home       &allow_pagedown  &allow_end
             >;
         };
